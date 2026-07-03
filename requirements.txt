@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+python-dotenv
+pillow
+pymupdf
+matplotlib
+fpdf2
